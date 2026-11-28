@@ -4666,6 +4666,14 @@ void get_monster_db_desc(const monster_info& mi, describe_info &inf,
                     inf.body << "Slain by " << 
                     mons_type_name(mons.ghost->slayer,DESC_A) <<
                     ", it craves vengeance; it ";
+                } else if (!invalid_monster_index(mons.props[ORIGINAL_FOE].
+                                                  get_int())) {
+                    string name =
+                        menv[mons.props[ORIGINAL_FOE].
+                             get_int()].name(DESC_PLAIN);
+                    inf.body <<
+                        "It seems to have a grudge against " <<
+                        pluralise_monster(name) << ". It ";
                 } else {
                     inf.body << "It ";
                 }
@@ -4673,10 +4681,19 @@ void get_monster_db_desc(const monster_info& mi, describe_info &inf,
                     inf.body << "presently seems" 
                              << ((mons.ghost->slayer != MONS_NO_MONSTER) ? 
                                  ", however, " : " ")
-                             << "to be furious with you.\n";
+                             << "to be furious with you.";
                 } else {
-                    inf.body << "bears you no particular rancour, but may attack anything that stands in its way.\n";
+                    inf.body << "bears you no particular rancour, but may attack anything that stands in its way.";
                 }
+                const actor *foe; const monster* foe_mons;
+                if ((foe = mons.get_foe()) &&
+                    (foe_mons = foe->as_monster()) &&
+                    foe_mons->alive() &&
+                    (foe_mons->type != mons.ghost->slayer)) {
+                    inf.body << " It is currently fixated on " <<
+                        foe_mons->full_name(DESC_A) << ".";
+                }
+                inf.body << "\n";
             }
         }
         break;
