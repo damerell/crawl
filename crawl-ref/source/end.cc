@@ -317,10 +317,14 @@ NORETURN void end_game(scorefile_entry &se)
 #endif
 
     // Never generate bones files of wizard or tutorial characters -- bwr
-    if (!crawl_state.game_is_tutorial()) {                                                                                                                                                                      
-        if (!non_death && !you.wizard) {                                                                                                                                                                                     monster_type slayer_type=se.slayer_type;                                                                                                                                                                         save_ghosts(ghost_demon::find_ghosts(slayer_type));                                                                                                                                                          }                                                                                                                                                                                                            }                                                                                                                                                                                                           
-    for (auto& limbolist : limbo_monsters) {                                                                                                                                                                    
-        save_limbo_ghosts(limbolist.first);                                                                                                                                                                     
+    if (!crawl_state.game_is_tutorial()) {
+        if (!non_death && !you.wizard) {
+            monster_type slayer_type=se.slayer_type;
+            save_ghosts(ghost_demon::find_ghosts(slayer_type));
+        }
+    }
+    for (auto& limbolist : limbo_monsters) {
+        save_limbo_ghosts(limbolist.first);
     }                                         
 
     for (auto &item : you.inv)
