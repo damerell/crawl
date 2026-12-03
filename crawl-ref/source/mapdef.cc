@@ -5645,8 +5645,17 @@ item_list::item_spec_slot item_list::parse_item_spec(string spec)
         item_spec result;
         if (parse_single_spec(result, specifier))
             list.ilist.push_back(result);
-        else
-            dprf(DIAG_DNGN, "Failed to parse: %s", specifier.c_str());
+        else {
+            // two errors here may be redundant but I want to be sure to
+            // catch this. At some point vanilla breaks it choking on
+            // malformed item specs and fixes it in
+            // 02af3d50c8ca72feb466625fcf3f7fdd5e477b9d
+            // so that's probably why a commit isn't applying cleanly here
+            mprf(MSGCH_ERROR, "Failed to parse vault item spec: %s",
+                 specifier.c_str());
+            error = make_stringf("Error parsing '%s':\n%s",
+                                 spec.c_str(), error.c_str());
+        }
     }
 
     return list;
