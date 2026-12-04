@@ -1,0 +1,24 @@
+mbase_speed menergy come direct from monster type, no conditionals.
+
+mbase_speed base 10, more is better
+oh but menergy is a struct based on terrain type sigh
+
+int monster::action_energy(energy_use_type et, bool countswim) const
+this gives a base 10 lower-is-better value (will need mons_should_swim)
+accounting for swift, ponderous, running, floundering in water
+
+also petrifying, frozen in lose::energy
+
+mons_base_speed -> monster::calc_speed (rolling berserk haste slow)
+needs a special rounding mode
+
+
+player_movement_speed
+transforms, water, liquif, running, pond, chei, tengu flight, frozen, ozo,
+mutations, swift... also got a div_rand_round element because of course
+it does
+
+player_speed does haste, berserk, slow, statform
+
+
+Distinguish hypothetical vs actual mon-info

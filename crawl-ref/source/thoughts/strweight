@@ -1,0 +1,32 @@
+How it was:
+describe.cc _stat_weight_string
+ takes an item, bool thrown: does weapon_str_weight(), effective stat.
+ returns a string.
+
+
+item-prop.cc weapon_str_weight
+ takes an item (which can be nullptr), returns a stat_weight
+
+item-prop.cc calc_stat_to_dam_base:
+ takes an item_def (which can be nullptr), returns an int
+
+What ought to happen:
+add STR_OR_FAVDEX to everything
+item-prop.cc weight_to_dam_stat:
+  takes a stat_weight, returns an int (random)
+   another version that returns a float
+   a third that returns a string
+
+              item_to_dam_stat:
+	       takes an item (which can be nullptr), calls the above
+	       can be called for int, double, string.
+	      skill_to_dam_stat:
+	       takes a skill, calls the above
+
+weapon_str_weight() as before
+
+ describe.cc _item_stat_weight_string:
+  replaces _stat_weight_string
+             skill_weight_string:
+	      does it for skills
+

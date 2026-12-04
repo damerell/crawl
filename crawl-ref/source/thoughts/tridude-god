@@ -1,0 +1,170 @@
+%%%%
+Ihpi'x
+
+Ihpi'x is the god of archers and, after months of debate and prayer at
+the Trifold Laitian Council a millenium ago, those who wield slings.
+When an arrow hits the bullseye or a hundred longbows spread death on
+a battlefield, when a shepherd defends a flock from wolves or when an
+assassin's bolt finds its target, Ihpi'x is there.
+
+%%%%
+Ihpi'x powers
+
+As worshippers of Ihpi'x gain skill with a bow, crossbow, or sling,
+they gain skill with the other weapons at an increased rate.
+Worshippers need never carry ammunition; Ihpi'x gathers it up into a
+vast divine armoury, placing shots in their worshippers' hands as
+needed. Especially devout worshippers will find Ihpi'x will even
+pluck their foes' ammunition from their hands.
+
+Worshippers may infuse their shots with magical energy, temporarily
+make use of weapons from the divine armoury, and call upon Ihpi'x to
+have their shots pierce their opponents and spare their allies, or to 
+suppress magical defences.
+
+Ihpi'x forbids the crude and unsophisticated practice of throwing
+objects at one's adversaries, and the use of magical defences against
+incoming shots.
+%%%% Ihpi'x wrath
+
+When Ihpi'x is angry, the sinner will find their foe's ranged weapons
+empowered against them at the most inconvenient of moments.
+
+Naturally, the use of ammunition and weapons from the divine armoury
+is reserved for the faithful.
+
+
+Piety titles (these are intentionally absurd for two reasons - all the
+serious titles are already used for Bows/Crossbows/Slings skills, and
+ceb suddenly exclaimed "Flighty!". Because it is unlikely your highest
+skill with this god will be Invocations, they are unlikely to be seen,
+so it's more of an easter egg than anything else).
+
+"Butt of the Joke" (apostate)
+"Loose"
+"Cranky"
+"Quivering"
+"Quarrelsome"
+"Flighty"
+"Tightly Strung"
+
+
+God peeves: 
+
+Ihpi'x dislikes it when "you hit a creature with a thrown object" or
+"you use magic against an incoming projectile" (to have reflection,
+repel missiles, or deflect missiles block a launched projectile).
+Ihpi'x likes it when "you kill enemies with ranged weapons".
+
+Vanilla has a change coming (in 0.24) that turns needles into darts,
+removing blowguns. We should pull this change forward - it's a good
+one anyway, getting rid of the oddities that blowguns use Throwing
+skill and that mummies can use blowguns without lungs, but it also
+avoids the question of why Ihpi'x minds blowguns.
+
+
+God abilities:
+0: "Ihpi'x gathers up any ammunition you see, passing it to you as
+needed".
+*: "Gaining skill with bows, crossbows, or slings increases your skill
+with the other two weapon types".
+**: "You may infuse your ranged attacks with magical energy."
+
+    Especially in view of Verity's lack of enthusiasm for the god
+    supporting spells, I have rethought things so the god doesn't
+    support or grant spells at all - this is in fact a divine ability
+    to turn on the permabuff, but based on Invocations not Charms, so
+    it won't stuff (say) Trolls of Ihpi'x with their terrible spell
+    apts. As an Ihpixie you can't use the spell at all (and hence
+    can't infuse melee attacks [1]).
+
+    This will cost nothing but the usual MP costs of Infusion. The
+    ability is got early because, as discussed, I think Infusion is
+    mostly useful early. Obviously it's possible V will convince me
+    otherwise.
+
+***: "You can request temporary use of a weapon from Ihpi'x's divine armoury".
+     This is intended to overcome the difficulty that it's no good
+     having three kinds of ammo and crosstrained skills if you don't
+     have anything to fire with. The weapon won't be great, although
+     quality will increase with piety; duration will increase with
+     Invocations. The ability comes in relatively early because I
+     don't want it to be too miserable if you've only found one kind
+     of weapon. Costs a very small amount of piety.
+
+     "Ihpi'x may snatch away projectiles which are about to be fired at you" 
+     (with a piety-dependent chance up to, I dunno, 50% at max piety;
+     doubled chance if the weapon is being thrown, because Ihpi'x just
+     hates that).
+
+****: "You can call upon Ihpi'x to make your shots pierce your enemies
+      and spare your friends."
+      This replaces the idea of granting and supporting Portal
+      Projectile. Costs piety, duration affected by Invocations, shots
+      fired when under the influence mulch iff you get any actual
+      benefit (because it will not spark joy to use the ability,
+      finish off all but one enemy, and then it have it scoff your
+      ammo for nothing).
+
+      "You can call upon Ihpi'x to suppress your enemies' magical
+      defences".
+      Costs piety, duration dependent on Invocations; shots you fire
+      ignore enemy RMsl (and any SH not granted by an actual physical
+      shield).
+
+      Possibly this is too situational in which case s/magical // and have
+      it bypass all enemy SH.
+
+      Also have an (a)bility to do both these at once just in case it
+      comes up.
+
+******: "You can request a superior weapon from Ihpi'x divine armoury."
+        Like the *** ability, but costs significant piety and the
+        weapon will be extremely good.
+
+Part of the design is that the god uses Invocations, partly to make
+skilling not quite as obvious as on a monster-whacking berserker, but
+nothing here really wants a tremendous amount of Invocations.
+
+The weapon-request abilities should work like new-acquirement in
+vanilla - present a small menu of choices from which you pick a
+weapon. You will automatically wield the selected weapon if you can,
+and will be (optionally, default on) warned if you can't (ie, you are
+selecting a 2h weapon and wearing a shield).
+
+[1] this will just make the implemention much easier and I don't
+expect Ihpixies will in general be very upset by being unable to cast
+the spell.
+
+Add the god to all sprints
+
+preferred ability letters (!)
+
+**** abilities
+
+superior ability letters. Check the 4th item is not literally identical
+to 1-3?
+
+icons
+
+XOM gifts throwing ammo if you're with Ihp'ix, also occasional clubs
+
+manuals of Throwing to be marked useless
+
+shop ammo
+
+piercing unrand
+
+all ammo seen
+
+crosstrain cost
+
+polymorph
+
+the weird weapon thing
+
+vanilla / other variant WJC
+
+extra vampire states
+
+Remember this has gone to TODO

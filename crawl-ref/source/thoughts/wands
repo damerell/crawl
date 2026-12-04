@@ -1,0 +1,48 @@
+describe.cc get_item_description and probably a bunch more
+
+evoke.cc
+ Some restoration
+ why is recharge_wand still in here? oh, removed later
+
+externs.h
+Wands used to use used_count (in externs.h) as track of monsters zapping
+ Min charge for a wand is always 1
+ Max is fixed by type
+ Hence we can use used_count to be the expected charge consumption (for unided
+ wands) 
+ pos is (-3,-3) for one in a chain
+ use an item_prop for next in chain
+
+item-name.cc
+ 
+item-prop-enum.h 
+ maybe restore zap_count_type if we turn out to want it for used_count
+
+item-prop.cc
+ restore wand_max_charges, maybe add wand_avg_charges
+
+item-status-flag-type.h
+
+items.cc
+ obviously replace _merge_wand_charges with some kind of add_wand_to_chain and
+ something to throw away the top wand in a chain (remove_wand_from_chain)
+ what's going on get_item_by_name?
+
+mon-act.cc also can empty wands
+  
+Something to do with identifying them (how was this not removed?)
+
+Going to need to check basically every use of item.pos (!)
+
+tilereg-inv.cc needs a call to something to get the minimum number of charges
+
+merge two chains (gah)
+
+what if the player goes to pick up part of a stack, eh?
+
+test cases one ID  one unID  one-of-each two-IDed two-unIDed
+one IDed
+one unIDed
+one of each
+two IDed
+two unIDed

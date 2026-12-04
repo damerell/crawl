@@ -1,0 +1,20 @@
+mon_energy_usage -> move and swim
+
+but also speed, energy_usage
+
+Every player turn a monster gets (mons.speed * you.time_taken) / 10
+
+so every aut it gets mons.speed
+
+    const monsterentry* entry = get_monster_data(mons->type);
+    int non_move_energy = min(entry->energy_usage.move,
+                              entry->energy_usage.swim);
+
+
+(mons_class_flag(mi.type, M_STATIONARY)
+
+monster::action_energy
+monster::calc_speed
+
+have full_describe_square pass to describe_monsters the monster's mv _right now_
+

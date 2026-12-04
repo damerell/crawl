@@ -1,0 +1,10 @@
+fire_thing
+  get_ammo_to_shoot
+    fire_warn_if_impossible
+    autoswitch_to_ranged
+    fire_choose_item_and_target
+    fire_validate_item
+  check for warnings
+  throw_it()
+
+fires_ammo_type (returns MI_STONE)

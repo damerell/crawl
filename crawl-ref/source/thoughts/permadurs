@@ -1,0 +1,17 @@
+              max 25 50 100 200
+infusion    1 25  33 58 108 208
+sog         2 50  32 50 50  50
+pproj       2 50  11 20 38  73
+sos         3 100 32 45 70  120
+regen       3 200 14 22 39  72
+
+battlesph   5 100 32 50 50  50 but separate charge reserve?
+excru wound 5 200 33 50 50  50
+rmsl
+dmsl        6 200 27 40 65 100 # but doubled
+ring flames 7 200 10 16 26  46
+darkness
+
+ring and excru at least unlikely to be cast at very low spellpower or MP regen
+
+permaforms

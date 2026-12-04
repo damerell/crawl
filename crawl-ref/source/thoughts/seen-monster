@@ -1,0 +1,12 @@
+ash_id_monster_equipment
+ vanilla - was in _monster_warning, removed, preceded mark_mon_equipment_seen
+ which become view_monster_equipment
+
+mark_mon_equipment
+ vanilla - as ash_id but also done in mon-poly.cc seen_monster
+
+seen_monster
+ while in mon-poly.cc, called all over the shop, returns if monster
+ previously seen.
+
+

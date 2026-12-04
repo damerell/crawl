@@ -1,0 +1,16 @@
+check the old duration
+changelog
+every use of previous DUR_
+spells.txt description, status.txt
+transfer text from duration_data.h to status.cc, don't forget to DARKGREY the DUR
+main.cc last feature
+miscast check
+permabuff.h
+status.h
+spl-data.h
+spl-selfench.cc
+Ongoing MP usage if not by the normal mechanism
+nominal duration
+permabuff_track on benefit
+interaction with berserk
+special conditions in permabuff_working

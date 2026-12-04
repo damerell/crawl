@@ -1,0 +1,1 @@
+gain XP; just after mon_acting call mon-act.cc line 1575; ouch()

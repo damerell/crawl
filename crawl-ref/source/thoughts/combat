@@ -1,0 +1,60 @@
+Proposal:
+Rapiers get riposte. They work with the best of Short or Long Blades
+skill. They also get +1 damage - this doesn't make them overwhelming,
+that's the base damage of a longsword, it just makes them more of a
+feasible general melee option on a Short Blades user.
+
+
+The big Long Blades - scimitar, broadsword, great sword, and claymore
+- - lose riposte, but gain +1/+2 base damage as per vanilla's riposte
+removal.
+
+
+All two-handers get +1 base damage to make them a bit more
+attractive. (FWIW, bcadrencrawl increases their base damage by quite a
+bit more). This doesn't include having to use a one-hander two-handed
+because you're a tiny spriggan.
+
+
+Reintroduce strength weighting -
+http://crawl.chaosforge.org/Strength_weighting - but a simplified
+system that just affects damage and serves to differentiate weapon
+classes a bit. (Vanilla has made long blades and all ranged
+projectiles entirely dex-based, so this is less radical).
+
+Maces: all Strength. This is kind of a schtick - it means if your
+STR/DEX are very uneven, maces are attractive - but it's not making
+them _better_ so the poor old great mace doesn't get a nerf.
+
+(M&F also arguably has a "schtick" in that the eveningstar is
+extremely good and the dungeon generates huge numbers of great maces).
+
+Crossbows: 100% Dex. This differentiates them nicely from slings and
+bows, and gets rid of the "why does strength affect crossbow damage"
+thing. The crossbow user, who doesn't have to pull on the bowstring
+while aiming, can aim for the opponent's weak spots precisely.
+
+However, keep crossbows from being a one-stat weapon (that's M&F's
+thing) by adding a minimum strength, with attack delay penalised if
+your necromancer arms are just too feeble to rewind your triple
+crossbow.
+
+Slings, bows, polearms, staves, axes, the "heavy" riposteless swords:
+3/4 Strength.
+
+Riposteful Long Blades: 1/2 STR, 1/2 DEX.
+
+Short Blades: 3/4 Dex.
+
+I think this has an acceptable balance impact - it makes strength a
+bit worse and dex a bit better, but strength is almost certainly still
+better than dex so this helps to even out the stats.
+
+   $allstr = $str;
+        $mosstr = int (0.5 + $str * 0.67 + $dex * 0.33 + (0.5 *
+        min($dex, $str/2)))\
+        ;
+            $balanc = int (0.5 + $str * 0.5 + $dex * 0.5 + (0.45 *
+            min($dex, $str)));
+
+

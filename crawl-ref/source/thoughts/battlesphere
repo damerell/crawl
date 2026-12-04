@@ -1,0 +1,26 @@
+mon-act.cc 
+
+_pre_monster_move() does apply_enchantments() and no-one else does
+which does apply_enchantment() and no-one else does
+which does decay_enchantment() and no-one else does
+which does lose_ench_duration()
+
+spellpower 100
+4 + 1d(110) / 10
+4 + 55
+4 + 5.5
+9.5
+
+45 + 50
+95
+
+recalling
+copy REGEN's special reserve handling
+
+mp to charms
+max reserve size
+describe ongoing cost correctly
+how is there so much divert at low MP?
+
+lights for battlesphere out
+exhausted

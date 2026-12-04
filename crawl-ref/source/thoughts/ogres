@@ -1,0 +1,14 @@
+97f78eae9ab4972b9c74a58c83f074df4709f246 (effectively description)
+6a4a694a3ee144124f8e2d6f326ac760f3c1f9a8 (description only)
+b353147457110261ac098040ca003fcdf0196121 (Og SB, LB, Axes -3 -> -1/-1/0)
+a5031da894dc1155be9bdc1dee60503700e8f89a (description only)
+0a4ebe0c6d0ac86a69aa7e3b3f03e8da620fd453 (description only, same as previous)
+b4023b899515e064ccc2f044f3c5d0ce370703a0 GSC base delay 1.9-1.8, worth reading the comment
+86bbc9b3b11d78528d6d697e4c26c1824a446acd nominally related change to mummy spellcasting 
+8e39459e6cb5dfcf577dc2e8f4d6754f59bc6b8b original change; SB -4 -> -3; MF -3->-1; staves -1->0; spell schools -3 -> -1; suggested weapons; some fiddling with monster ogres
+
+9db7d08c1ce760c23c3b5f746c63f84bae14fd95 GSC 1.8->1.9, GC 1.7-1.6
+
+ab3cf41a373173a495257f2d9559b6c6dfb43c30 HE removal, just writing this down because you'll want it
+
+Gooncrawl has +3 M&F but all the other bennies given since

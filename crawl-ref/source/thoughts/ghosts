@@ -1,0 +1,54 @@
+Right now:
+
+find_ghosts is called when you die
+find_extra_ghosts is used to scoop up extra ghosts
+
+find_transiting_ghosts (wha? used by find_extra_ghosts but how can they be in transit?)
+
+announce_ghost does what?
+
+ghosts_banned could be changed, also max_ghosts_per_level ghost_eligible
+
+it is files.cc's _make_level that checks ghost_eligible then load_ghosts (why 1 in 3 of loading multiple ghosts)?
+
+load_ghosts calls ghost_init
+
+could we move loaded_ghosts into the level struct?
+
+Probably keep 1/3 chance of loading... no, because of decreased chance of being rid of it or ever seeing it.
+
+Load one ghost only.
+
+transit list (up MAX_LOST) is by level_id, m_transit_list
+... we could clone the whole thing?
+
+When level created, create ghost but in limbo
+Whenever monster created, check for ghost in limbo targetting that kind of monster. If so, flag monster.
+Whenever flagged monster spots you, check if ghost either has no target or this monster as target. If so, assign target, bring ghost into being.
+Ghost; if target too far away, or can't be found, return to limbo.
+When flagged monster dies, check ghost.
+
+savefile compat:
+limbo list (done)
+monster flags (done with props?)
+
+does the destroyed inventory return magically? yes
+ghost_demon::find_transiting_ghosts?
+what can reset mons->foe? Gozag, for one
+
+dispose of the old code causing ghosts to fade into shadows
+need to check foes whenever a monster dies (done)
+what is foe_memory??
+mon_death.cc
+monster_cleanup handles any removal
+
+it is load_level that does
+_grab_followers()
+delete_level
+
+TODO: if level to be deleted, feed limbo ghosts - rewrite the bones_file_name
+thingy
+on death, check the entire limbo monster list
+
+save_ghosts calls _make_bones_file and takes a vector
+_make_bones_file calls _make_ghost_filename

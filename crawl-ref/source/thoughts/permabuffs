@@ -1,0 +1,32 @@
+Gooncrawl
+36108f49dbadd80d525201cde8346349ba3fceb1 (evil permabuffs, good gods)
+and a like fix for Trog 8df249986ccc6dcb05f9e4c3c167f7b5a7089cb5
+                        44aa42e7eb80aed034488daf8c1ca53c87e00adf
+14fc994bccc636715ea8ffb4d98f6492800a228a (statusses for permabuffs)
+spl-selfench.cc
+
+Trog done
+Dispelling v. cancellation done?
+debuff_player is done by
+cancel pots (end and end durs)
+sif wrath   (end)
+quicksilver dragons (increase durs)
+severe charms miscast (end)
+
+amnesia done
+brainlessness antimagic -Cast items done
+
+make it do something done
+statusses done
+
+infusion's old duration (8 +roll_dice(2,pow), 100)
+pow up to 25 so 2d25, avg 26+8 = 34
+
+scale pow by spell failure for permas (no, bad idea)
+
+Is having miscasts turn up less often vs having them turn up in combat a fair deal?
+
+Disallow drop+recast, SIGH
+
+-Cast
+check the diff for the miscast function

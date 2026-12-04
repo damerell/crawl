@@ -1,0 +1,3 @@
+items.cc - move_item and copy_item (used everywhere) and you dropping (but how?)
+
+terrain.cc - _dgn_check_terrain_items - should act differently

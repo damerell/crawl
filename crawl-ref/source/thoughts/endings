@@ -1,0 +1,19 @@
+abyss.cc - 
+    env.markers.add(new map_corruption_marker(pos, duration));
+    env.markers.clear_need_activate();
+    env.markers.find
+                get_all
+    return !!env.markers.find(MAT_CORRUPTION_NEXUS);
+
+This seems to be the way to do it
+
+don't forget savefile compat, add an option:
+ docs/options_guide.txt
+ initfile.cc
+ options.h
+
+"might" warning on voluntary shaft
+
+test D, O, E, T, A, V
+
+formicid shafts
